@@ -1,0 +1,2 @@
+Hi Welcome to new git repository
+here it we are adding files in remotly
